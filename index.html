@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <title>Portfolio</title>
+</head>
+
+<body>
+  <!-- Header Part -->
+  <header>
+    <nav id="nav">
+      <div class="navbar">
+        <h1 class="head">Rinku</h1>
+        <ul class="navList">
+          <li><a class="list" href="#nav">Home</a></li>
+          <li><a class="list" href="#About">About</a></li>
+          <li><a class="list" href="#Skills">Skils</a></li>
+          <li><a class="list" href="#Projects">Projects</a></li>
+          <li><a class="list" href="#Contact">Contact</a></li>
+        </ul>
+        <i id="menu-icon" class="fa-solid fa-list"></i>
+      </div>
+      <!-- // sidebar  -->
+      <div class="sidebar">
+        <h1 class="head">Rinku</h1>
+        <i id="close-icon" class="fa-solid fa-xmark"></i>
+        <ul class="sideNavList">
+          <li><a class="list" href="#nav">Home</a></li>
+          <li><a class="list" href="#About">About</a></li>
+          <li><a class="list" href="#Skills">Skills</a></li>
+          <li><a class="list" href="#Projects">Projects</a></li>
+          <li><a class="list" href="#Contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <!-- MAIN SECTION START ///////// -->
+  <main>
+    <section class="hero">
+      <div class="profile">
+        <img class="img" src="img/pro.jpg" alt="" />
+      </div>
+      <div class="page">
+        <h1>Hello I'm Rinku</h1>
+        <p>
+          a passionate web developer who loves creating responsive and
+          user-friendly websites.
+          <br />
+          I enjoy turning ideas into clean, functional designs that deliver
+          real impact.
+        </p>
+        <button class="btn">Click Me</button>
+      </div>
+    </section>
+    <!-- MAIN SECTION END //////////// -->
+    <section id="mainSection">
+      <!--//////////////////////////// About ////////////////////// -->
+      <section class="box" id="About">
+
+
+        <h2>About Me</h2>
+
+
+        <br />
+        <div class="para">
+          <img
+            src="https://weblium.com/blog/wp-content/uploads/2021/05/19-Best-About-Me-Page-Examples-and-How-to-Write-a-Killer-About-Me-Page-1-1-1.png"
+            alt="" />
+          <div class="p1">
+
+            <p>
+              Hi, I'm Ritesh. I'm currently learning Full Stack Web
+              Development at Avish Educom.
+              <br>
+              So far, I've built two projects — one focused on fetching data
+              from an API and another being my personal portfolio website.
+              <br>
+              I have a good understanding of HTML, CSS, and JavaScript and
+              I'm always eager to learn more and improve my skills.
+            </p>
+            <br>
+            <h3>
+              Purpose
+            </h3>
+            <p>
+
+              contribute to innovative projects and grow as a professional in the
+              field.
+              To leverage my skills and knowledge in web development to
+
+            </p>
+          </div>
+        </div>
+      </section>
+      <!--///////////////// Skills ////////////////////////// -->
+
+      <div id="Skills" class="box">
+        <h2>Skills</h2>
+        <div class="skillsec">
+
+          <section id="skills-container"></section>
+          <div class="skillimg">
+            <img src="img/skill.png" alt="">
+
+          </div>
+        </div>
+      </div>
+      <!--//////////////////////// Project ////////////////////// -->
+      <div id="Projects" class="box">
+        <h2>My Projects</h2>
+        <div class="projectContaner">
+          <div class="pro1">
+            <h2>API Handling</h2>
+            <img class="proimg" src="img/api.jpeg" alt="">
+            <h3>Handling APIs using the Fetch API</h3>
+            <p></p>
+          </div>
+
+          <div class="pro2">
+            <h2>Portfolio</h2>
+            <img class="proimg" src="img/port.jpg" alt="">
+            <h3>This is a modern and fully responsive <br>
+              portfolio website built using HTML, CSS, and JavaScript.</h3>
+          </div>
+        </div>
+      </div>
+
+    </section>
+    <!--//////////////////////// Contact /////////////////////////// -->
+    <footer id="Con">
+
+      <div id="Contact" class="box">
+        <h1>Contact</h1>
+        <div class="contactform">
+          <form action="">
+            <br>
+            <input placeholder="Name" type="text" id="name" name="name" required><br>
+            <br>
+            <input placeholder="Email" type="email" id="email" name="email" required><br>
+            <br>
+            <textarea placeholder="Message:" id="message" name="message" rows="4" required></textarea><br><br>
+            <input type="submit" value="Submit">
+          </form>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

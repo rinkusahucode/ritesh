@@ -1,0 +1,20 @@
+{
+    "skills": [
+        {
+            "Name": "HTML",
+            "img": "img/img1.png"
+        },
+        {
+            "Name": "CSS",
+            "img": "img/img2.png"
+        },
+        {
+            "Name": "JavaScript",
+            "img": "img/img3.webp"
+        },
+        {
+            "Name": "MS Office",
+            "img": "img/img4.png"
+        }
+    ]
+}
